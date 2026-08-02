@@ -1,5 +1,5 @@
 // Firebase Initialization & Dual Storage Fallback System
-// Integrated with project: english-f8f01
+// Integrated with project: english-ad00c
 
 // CDN Imports for Firebase v10 Modular SDK
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js';
@@ -27,15 +27,15 @@ import {
   onSnapshot 
 } from 'https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js';
 
-// User Provided Firebase Configuration (english-f8f01)
+// User Provided Firebase Configuration (english-ad00c)
 export const DEFAULT_FIREBASE_CONFIG = {
-  apiKey: "AIzaSyBoWoBrjm7fwxejNoIvRGC--Pe2wYYgeU8",
-  authDomain: "english-f8f01.firebaseapp.com",
-  projectId: "english-f8f01",
-  storageBucket: "english-f8f01.firebasestorage.app",
-  messagingSenderId: "979168506021",
-  appId: "1:979168506021:web:a0fe8c94c969669e6c9d4c",
-  measurementId: "G-9S5Y8D1ZW0"
+  apiKey: "AIzaSyC8GkTwAM9lUhNwaR-_qH_-OplMTAxcuy0",
+  authDomain: "english-ad00c.firebaseapp.com",
+  projectId: "english-ad00c",
+  storageBucket: "english-ad00c.firebasestorage.app",
+  messagingSenderId: "460743775527",
+  appId: "1:460743775527:web:67ba6b4827c5c50f1e0502",
+  measurementId: "G-58P8HEQ79H"
 };
 
 const STORAGE_KEY_CONFIG = 'craftvoca_firebase_config';
@@ -63,7 +63,7 @@ const initFirebaseSystem = () => {
       auth = getAuth(app);
       db = getFirestore(app);
       isFirebaseActive = true;
-      console.log('🔥 Firebase initialized successfully for english-f8f01!');
+      console.log('🔥 Firebase initialized successfully for english-ad00c!');
     } catch (err) {
       console.warn('⚠️ Firebase init failed, running in Local Storage Fallback mode.', err);
       isFirebaseActive = false;

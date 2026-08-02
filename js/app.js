@@ -179,6 +179,15 @@ class AppController {
         fbBadge.textContent = '💾 로컬 데모 모드 (Firebase 키 미설정)';
       }
     }
+
+    const btnLogout = document.getElementById('btn-logout');
+    if (btnLogout) {
+      if (user.isFirebase || user.displayName !== '탐험가') {
+        btnLogout.classList.remove('d-none');
+      } else {
+        btnLogout.classList.add('d-none');
+      }
+    }
   }
 
   bindFirebaseConfigModal() {
